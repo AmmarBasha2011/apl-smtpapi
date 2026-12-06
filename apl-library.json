@@ -1,0 +1,20 @@
+{
+  "name": "smtpapi",
+  "package": "smtpapi",
+  "version": "1.0.0",
+  "title": "مكتبة smtpapi — مكتبة smtpapi للغة APL للغة APL",
+  "description": "مكتبة smtpapi للغة APL. كلمات عربية للغة APL تلف حزمة smtpapi.",
+  "entry": "smtpapi_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "smtpapi"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "smtpapi"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-smtpapi"
+}
