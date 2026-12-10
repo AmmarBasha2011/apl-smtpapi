@@ -3,7 +3,7 @@
  "package": "smtpapi",
  "version": "1.0.0",
  "title": "مكتبة smtpapi للغة APL",
- "description": "مكتبة smtpapi للغة APL. كلمات عربية للغة APL تلف حزمة smtpapi.",
+ "description": "إضافة ترويسات البريد عبر SendGrid بأسماء عربية: الاستبدالات والتصفية.",
  "entry": "smtpapi_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
